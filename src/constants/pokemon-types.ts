@@ -1,0 +1,20 @@
+export const typeColors: Record<string, string> = {
+  Grass: "bg-green-500",
+  Fire: "bg-red-500",
+  Water: "bg-blue-500",
+  Electric: "bg-yellow-400 ", 
+  Poison: "bg-purple-500",
+  Flying: "bg-indigo-400",
+  Bug: "bg-lime-500",
+  Normal: "bg-gray-400",
+  Ground: "bg-amber-600",
+  Fairy: "bg-pink-400",
+  Fighting: "bg-orange-700",
+  Psychic: "bg-pink-600",
+  Rock: "bg-stone-500",
+  Steel: "bg-slate-400",
+  Ice: "bg-cyan-300 ",
+  Ghost: "bg-violet-800",
+  Dragon: "bg-indigo-700",
+  Dark : "bg-gray-900"
+};
